@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-olive-50: #f4f7f2;
+  --color-olive-100: #e3ebe0;
+  --color-olive-200: #c5d9bf;
+  --color-olive-300: #9dbf94;
+  --color-olive-400: #759f69;
+  --color-olive-500: #558247;
+  --color-olive-600: #426636;
+  --color-olive-700: #35512d;
+  --color-olive-800: #2d4127;
+  --color-olive-900: #253621;
+  --color-olive-950: #1a1c18;
+
+  --color-gold-300: #e6cf9b;
+  --color-gold-400: #d4b483;
+  --color-gold-500: #c19a6b;
+
+  --color-stone-850: #1c1c1c;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Lato", sans-serif;
+  --font-script: "Great Vibes", cursive;
+
+  --image-grain: url("https://grainy-gradients.vercel.app/noise.svg");
+}
+
+/* Custom Utilities */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Custom Selection Color */
+::selection {
+    background-color: var(--color-olive-500);
+    color: white;
+}
+
+body {
+    background-color: var(--color-olive-950);
+    color: var(--color-olive-50);
+}
